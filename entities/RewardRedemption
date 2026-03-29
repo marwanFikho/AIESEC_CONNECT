@@ -1,0 +1,30 @@
+{
+  "name": "RewardRedemption",
+  "type": "object",
+  "properties": {
+    "ir_partner_id": {
+      "type": "string"
+    },
+    "reward_id": {
+      "type": "string"
+    },
+    "points_spent": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "fulfilled",
+        "rejected"
+      ],
+      "default": "pending"
+    }
+  },
+  "required": [
+    "ir_partner_id",
+    "reward_id",
+    "points_spent"
+  ]
+}

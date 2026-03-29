@@ -1,0 +1,40 @@
+{
+  "name": "Reward",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "points_cost": {
+      "type": "number"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "discount",
+        "priority_matching",
+        "marketing",
+        "partnership",
+        "exclusive"
+      ]
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "quantity_available": {
+      "type": "number"
+    },
+    "is_available": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "title",
+    "points_cost",
+    "category"
+  ]
+}

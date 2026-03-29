@@ -1,0 +1,33 @@
+{
+  "name": "PointTransaction",
+  "type": "object",
+  "properties": {
+    "ir_partner_id": {
+      "type": "string"
+    },
+    "action_type": {
+      "type": "string",
+      "enum": [
+        "applicant_sent",
+        "ep_approved",
+        "ep_realized",
+        "reward_redeemed",
+        "bonus"
+      ]
+    },
+    "points": {
+      "type": "number"
+    },
+    "description": {
+      "type": "string"
+    },
+    "opportunity_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "ir_partner_id",
+    "action_type",
+    "points"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "IRPartner",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "entity_name": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "total_points": {
+      "type": "number",
+      "default": 0
+    },
+    "applicants_sent": {
+      "type": "number",
+      "default": 0
+    },
+    "approved_eps": {
+      "type": "number",
+      "default": 0
+    },
+    "realized_eps": {
+      "type": "number",
+      "default": 0
+    },
+    "avatar_url": {
+      "type": "string"
+    },
+    "rank": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "name",
+    "entity_name",
+    "email"
+  ]
+}
